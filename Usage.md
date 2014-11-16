@@ -5,9 +5,9 @@ The config file contains all configuratin options. The default location is under
 To use this script you need a host installed on lvm ([http://www.redhat.com/magazine/009jul05/features/lvm2/](some info)). The snapshot of function lvm allows a complete live backup of any data on a logical volume. Since lvm snapshots need to be stored somewhere, your volume group needs to have some free space.
 
 Output of vgs on one of my systems:
-vgs
+<pre>vgs
   VG        #PV #LV #SN Attr   VSize  VFree
-  VG_System   1   4   0 wz--n- 14,90g 4,56g
+  VG_System   1   4   0 wz--n- 14,90g 4,56g</pre>
 
 This example shows that the volume group VG_System is 14,90G large and has 4,56G free space. Within this free space, a snapshot can be created. The snapshot size depends on how much data you expect to change while the snapshot exists. A 2G snapshot will be lost, if more than 2G data is changed on the snapshoted volume. For a normal system backup 2G is probably enough. The script will backup the volumes in order not simultaneously, which means for five volumes in a volume group you need only 1x2G, not 5x2G for snapshotting.
 
