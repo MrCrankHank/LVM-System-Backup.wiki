@@ -2,7 +2,7 @@
 The config file contains all configuratin options. The default location is under /etc/default, but you can also specify a location as first parameter. Be sure to configure every option, which is tagged as 'Necessary'. Otherwise the script will throw errors. Every option is explained in detail in this file.
 
 ## LVM
-To use this script you need a host installed on lvm ([http://www.redhat.com/magazine/009jul05/features/lvm2/](some info)). The snapshot of function lvm allows a complete live backup of any data on a logical volume. Since lvm snapshots need to be stored somewhere, your volume group needs to have some free space.
+To use this script you need a host installed on lvm ([http://www.redhat.com/magazine/009jul05/features/lvm2/](some info)). The snapshot function pf lvm allows a complete live backup of any data on a logical volume. Since lvm snapshots need to be stored somewhere, your volume group needs to have some free space.
 
 Output of vgs on one of my systems:
 <pre>vgs
