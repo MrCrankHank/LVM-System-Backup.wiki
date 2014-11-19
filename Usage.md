@@ -15,7 +15,7 @@ This example shows that the volume group VG_System is 14,90G large and has 4,56G
 The backups are stored on a remote server, which must be reachable via ssh. Unless you want to type a password for every backup you do, it is advised to setup ssh public key authentication. Also you should create a dedicated backup user on your remote server. If everything is up and running, create a connection to your backup server and accept the ssh fingerprint. This has to be done only once.
 
 ## Output
-Default, the script will only write errors and "Backup successful!" at the end of a backup to stdout. If you need a more verbose output, you need to turn on verbose logging by setting 'VERBOSE=1' in the config file. The verbose output also goes to stdout.
+Default, the script will only write errors and "Backup successful!" at the end of a backup to stdout. If you need a more verbose output, you can turn on verbose logging by setting 'VERBOSE=1' in the config file. The verbose output also goes to stdout.
 
 ## Nagios Plugin
 You can monitore the success of backups via nagios. Look at the usage of the plugin, to get further informations.
